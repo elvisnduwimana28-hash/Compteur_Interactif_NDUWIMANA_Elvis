@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" class="h-full bg-gray-100">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compteur Interactif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-full flex items-center justify-center">
+
+    <div class="bg-white rounded-lg shadow-xl p-8 w-full max-w-sm">
+        
+        <div class="text-center mb-6">
+            <h1 id="counter-display" class="text-9xl font-bold text-gray-800">-</h1>
+        </div>
+
+        <div class="flex justify-center gap-4 mb-6">
+            <button id="btn-dec" class="w-16 h-16 bg-red-500 text-white text-4xl font-bold rounded-full hover:bg-red-600 transition">-</button>
+            <button id="btn-inc" class="w-16 h-16 bg-green-500 text-white text-4xl font-bold rounded-full hover:bg-green-600 transition">+</button>
+        </div>
+
+        <fieldset class="border-t pt-4">
+            <legend class="text-lg font-medium text-gray-900 mb-2">Mode de communication :</legend>
+            <div class="space-y-2">
+                <div class="flex items-center">
+                    <input id="mode-ajax" name="mode" type="radio" value="ajax" class="h-4 w-4 text-blue-600 border-gray-300" checked>
+                    <label for="mode-ajax" class="ml-3 block text-sm font-medium text-gray-700">AJAX</label>
+                </div>
+                <div class="flex items-center">
+                    <input id="mode-polling" name="mode" type="radio" value="polling" class="h-4 w-4 text-blue-600 border-gray-300">
+                    <label for="mode-polling" class="ml-3 block text-sm font-medium text-gray-700">Polling</label>
+                </div>
+                <div class="flex items-center">
+                    <input id="mode-websocket" name="mode" type="radio" value="websocket" class="h-4 w-4 text-blue-600 border-gray-300">
+                    <label for="mode-websocket" class="ml-3 block text-sm font-medium text-gray-700">WebSocket</label>
+                </div>
+            </div>
+        </fieldset>
+
+        <div class="mt-4 flex items-center justify-center">
+            <span id="ws-status-indicator" class="h-3 w-3 rounded-full bg-gray-400 mr-2"></span>
+            <span id="ws-status-text" class="text-sm text-gray-600">WebSocket: Inactif</span>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
