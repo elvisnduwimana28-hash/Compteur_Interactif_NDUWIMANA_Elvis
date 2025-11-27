@@ -41,7 +41,7 @@ Pour valider les étapes de l'exercice, j'ai ouvert deux fenêtres de navigateur
 **MODE AJAX**
 Observation : Le compteur change dans la fenêtre A, mais pas dans la fenêtre B parce que le serveur met à jour la variable globale **compteur**, mais il ne peut pas mettre à jour l'info vers la fenêtre B. La fenêtre B ne verra le changement que si elle rafraîchit la page.
 
-![Démonstration du Mode Ajax](gifs/ajax.gif)
+![Image](https://github.com/user-attachments/assets/b5937e5d-df13-4572-8c98-bc219cb6df03)
 
 
 **MODE POLLING**
@@ -52,7 +52,7 @@ Observation: La fenêtre B finit par se mettre à jour toute seule au bout de 3 
 **MODE WEBSOCKET**
 Observation: Les deux compteurs se mettent à jour instantanément et simultanément.Une connexion permanente est ouverte (visible dans **ws_connections** côté Python). Le serveur diffuse la nouvelle valeur à tous les clients connectés dès qu'une modification survient.
 
-![Démonstration du WebSocket en temps réel](https://github.com/elvis35847/TP_Compteur_Interactif_Elvis/blob/6f549604e4a12b41226a97f0d1cf00202b1d3f19/gifs/websocket.gif)
+![Démonstration du WebSocket en temps réel](gifs/websocket.gif)
 
 
 
