@@ -1,7 +1,7 @@
 
 # 📚 TP Réseaux et Sécurité - Exercice 4 : Compteur Interactif
 
-Ce dépôt contient la réalisation de l'**Exercice 4** du cours de Réseaux (L3 STI). L'objectif est de mettre en pratique les architectures Web en créant un compteur partagé stocké sur un serveur, modifiable par plusieurs clients.
+Ce dépôt contient la réalisation de l'**Exercice 4** du cours de Réseaux (L3 STI). L'objectif est de mettre en pratique un compteur interactif partagé stocké sur un serveur, modifiable par plusieurs clients.
 
 
 ## Installation et Lancement
@@ -29,7 +29,7 @@ python main.py
 
 http://127.0.0.1:8000
 
-### Scénarios de Test
+### SCENARIO DE TEST
 
 **Côté Serveur**
 
